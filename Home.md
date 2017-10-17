@@ -21,9 +21,9 @@
     * #### URL Params:
       None
     * #### Data Params:
-      {
+      `{
         Search: ’Search keyword’ 
-      }
+      }`
 
 3. ### Restaurant Details API
     Data for restaurant with particular restaurantID
@@ -46,12 +46,12 @@
     * #### URL Params:
       None
     * #### Data Params:
-      {
-        Name: ‘User name’
-        Email: ‘User email’
-        Username: ‘username to be used to login’
+      `{
+        Name: ‘User name’,
+        Email: ‘User email’,
+        Username: ‘username to be used to login’,
         Password: ‘password to authenticate user’
-      }
+      }`
   
 2. ### User Authenticate API
     Used to authenticate user
@@ -62,7 +62,7 @@
     * #### URL Params:
       None
     * #### Data Params:
-      {
-        Username: ‘Username corresponding to user’
+      `{
+        Username: ‘Username corresponding to user’,
         Password: ‘Password to authenticate the user’
-      }
+      }`
