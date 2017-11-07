@@ -7,7 +7,7 @@
 4. now run mapping.js and addData.js to initialise the database:
 ```
 node mapping.js
-node mapping.js
+node addData.js
 ```
 
 5. ready to use backend server
