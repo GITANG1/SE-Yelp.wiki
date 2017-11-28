@@ -22,6 +22,8 @@ The Home page provides a quick search feature. Based on which tag the user click
 ## Restaurant Page
 1. **Selecting a Restaurant to view its details**
 
-When the user selects a particular Restaurant he is redirected to the Restaurant page where-in the user can view and interact with restaurant specific details, for instance: view the restaurant menu, check-in, write a review. If the user is not logged in, the check-in button is unavailable and the Write a Review button is disabled.
+When the user selects a particular Restaurant he is redirected to the Restaurant page where-in the user can view and interact with restaurant specific details, for instance: view the restaurant menu, check-in, write a review. If the user is not logged in, the check-in button is unavailable and the "Write a Review" button is disabled.
 
 ![restaurant page](https://github.com/GITANG1/SE-Yelp/blob/master/gifs/4.gif) 
+
+if the User is not logged-in the "Write a Review" button is disabled and asks the user to login
