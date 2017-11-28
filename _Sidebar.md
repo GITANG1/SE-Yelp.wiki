@@ -21,7 +21,7 @@
 
   - [[User API|Documentation: Backend API#user-api]]
       - [[User Register API|Documentation: Backend API#1-user-register-api]]
-      - [[User authenticate API|Documentation: Backend API#2-user-authenticate-api]
+      - [[User authenticate API|Documentation: Backend API#2-user-authenticate-api]]
       - [[User Update API|Documentation: Backend API#3-user-update-api]]
 
 
