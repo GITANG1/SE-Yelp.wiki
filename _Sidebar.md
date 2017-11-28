@@ -2,27 +2,27 @@
 * [[Documentation: Backend API]]
 
    - [[Restaurant API|Documentation: Backend API#restaurant-api]]
-      - [Restaurants Listing API](#1-restaurants-listing-api)
-      - [Restaurants Searching API](#2-restaurants-searching-api)
-      - [Restaurant Details API](#3-restaurant-details-api)
-      - [Restaurant Search by Geolocation API](#4-restaurant-search-by-geolocation-api)
-      - [Restaurant Search by Tags API](#5-restaurant-search-by-tags-api)
+      - [[Restaurants Listing API|Documentation: Backend API#1-restaurants-listing-api]]
+      - [[Restaurants Searching API|Documentation: Backend API#2-restaurants-searching-api]]
+      - [[Restaurant Details API|Documentation: Backend API#3-restaurant-details-api]]
+      - [[Restaurant Search by Geolocation API|Documentation: Backend API#4-restaurant-search-by-geolocation-api]]
+      - [[Restaurant Search by Tags API|Documentation: Backend API#5-restaurant-search-by-tags-api]]
 
-  - [Ratings API](#ratings-api)
-      - [Ratings Listing by Restaurant API](#1-ratings-listing-by-restaurant-api)
-      - [Ratings Listing by User API](#2-ratings-listing-by-user-api)
-      - [Ratings Insert API](#3-ratings-insert-api)
-      - [Ratings Delete API](#4-ratings-delete-api)
+  - [[Ratings API|Documentation: Backend API#ratings-api]]
+      -[[Ratings Listing by Restaurant API|Documentation: Backend API#1-ratings-listing-by-restaurant-api]]
+      - [[Ratings Listing by User API|Documentation: Backend API#2-ratings-listing-by-user-api]]
+      - [[Ratings Insert API|Documentation: Backend API#3-ratings-insert-api]]
+      - [[Ratings Delete API|Documentation: Backend API#4-ratings-delete-api]]
 
-  - [Checkin API](#checkin-api)
-      - [Checkin Listing by User API](#1-checkin-listing-by-user-api)
-      - [Checkin by User for particular Restaurant API](#2-checkin-by-user-for-particular-restaurant-api)
-      - [Checkin Insert API](#3-checkin-insert-api)
+  - [[Checkin API|Documentation: Backend API#checkin-api]]
+      - [[Checkin Listing by User API|Documentation: Backend API#1-checkin-listing-by-user-api]]
+      - [[Checkin by User for particular Restaurant API|Documentation: Backend API#2-checkin-by-user-for-particular-restaurant-api]]
+      - [[Checkin Insert API|Documentation: Backend API#3-checkin-insert-api]]
 
-  - [User API](#user-api)
-      - [User Register API](#1-user-register-api)
-      - [User authenticate API](#2-user-authenticate-api)
-      - [User Update API](#3-user-update-api)
+  - [[User API|Documentation: Backend API#user-api]]
+      - [[User Register API|Documentation: Backend API#1-user-register-api]]
+      - [[User authenticate API|Documentation: Backend API#2-user-authenticate-api]
+      - [[User Update API|Documentation: Backend API#3-user-update-api]]
 
 
 
