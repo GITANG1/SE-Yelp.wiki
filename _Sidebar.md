@@ -1,10 +1,10 @@
 
 * [[Documentation: Frontend]]
 
-    * [[Home Page|Documentation: Frontend#home-page]]
-     - [Search Based on Geolocation](#1-search-based-on-geolocation)
-     - [Search based on location suggestions](#2-search-based-on-location-suggestions)
-     - [Search using Quick Searches](#3-search-using-quick-searches)
+    - [[Home Page|Documentation: Frontend#home-page]]
+      - [[Search Based on Geolocation|Documentation: Frontend#1-search-based-on-geolocation)]]
+      - [Search based on location suggestions](#2-search-based-on-location-suggestions)
+      - [Search using Quick Searches](#3-search-using-quick-searches)
 
   - [Restaurant Page](#restaurant-page)
      - [Select a Restaurant to view its details](#1-select-a-restaurant-to-view-its-details)
