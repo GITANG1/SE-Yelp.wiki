@@ -1,26 +1,39 @@
 # Front-end Features and usage
+
+
+- [Home Page](#home-page)
+    - [Searching Based on Geolocation](#1-searching-based-on-geolocation)
+    - [Searching based on location suggestions](#2-searching-based-on-location-suggestions)
+    - [Searching using Quick Searches](#3-searching-using-quick-searches)
+
+- [Restaurant Page](#restaurant-page)
+    - [Selecting a Restaurant to view its details](#1-selecting-a-restaurant-to-view-its-details)
+    - [Checking into a particular Restaurant](#2-checking-into-a-particular-restaurant)
+    - [Write a Review](#3-write-a-review)
+
+
 ## Home Page
-1. **Searching Based on Geolocation**
+### 1. **Searching Based on Geolocation**
 
 The home page asks user for location and when the user allows location it uses Google Maps API to get the city. This autofills the search box for location. The user can keep the search box blank if he needs all the restaurants in that location or enter a search string for a restaurant. This will return restaurant list based on the search criterion.
 
 ![Geolocation](https://github.com/GITANG1/SE-Yelp/blob/master/gifs/1.gif)
 
 
-2. **Searching based on location suggestions**
+### 2. **Searching based on location suggestions**
 
 If the user blocks the Geolocation request then the user has to fill the search detials. The user gets suggestions on the basis of the search string he types. These suggestions are loaded from the database. Suggestions are provided for both: Restaurant name and Location.
 
 ![GeolocationBlock](https://github.com/GITANG1/SE-Yelp/blob/master/gifs/2.gif)
 
-3. **Searching using Quick Searches**
+### 3. **Searching using Quick Searches**
 
 The Home page provides a quick search feature. Based on which tag the user clicks corresponding results are show to the user. In this case the user does not need to type enter the search string for restaurant. Location can be either Geolocation or can be a entered string by the user
 
 ![searchbytags](https://github.com/GITANG1/SE-Yelp/blob/master/gifs/3.gif)
 
 ## Restaurant Page
-1. **Selecting a Restaurant to view its details**
+### 1. **Selecting a Restaurant to view its details**
 
 When the user selects a particular Restaurant he is redirected to the Restaurant page where-in the user can view and interact with restaurant specific details, for instance: view the restaurant menu, check-in, write a review. If the user is not logged in, the check-in button is unavailable and the "Write a Review" button is disabled. The Restaurant Page Provides with three tabs viz. Overview , Menu and Reviews.
 
@@ -37,13 +50,13 @@ if the User is not logged-in the "Write a Review" button is disabled and asks th
 ![write a review](https://github.com/GITANG1/SE-Yelp/blob/master/gifs/5.gif) 
 
 
-2. **Checking into a particular Restaurant**
+### 2. **Checking into a particular Restaurant**
 
 When the User Logs in the Check-in function becomes available to the user on the restaurant. The user can now check-in.
 
 ![write a review](https://github.com/GITANG1/SE-Yelp/blob/master/gifs/8.gif) 
 
-3. **Write a Review**
+### 3. **Write a Review**
 
 Since the User is now logged in the user can give review to the restaurant. The "Write a Review" button on the Restaurant Page allows the user access the page element that accepts user rating and review. When the user Submits the Review using "submit review" button the data is sent to the server and the reviews can now be seen in the reviews tab on the restaurant page
 
