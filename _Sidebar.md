@@ -6,7 +6,7 @@
       - [Search based on location suggestions](#2-search-based-on-location-suggestions)
       - [Search using Quick Searches](#3-search-using-quick-searches)
 
-  - [Restaurant Page](#restaurant-page)
+  - [[Restaurant Page|Documentation: Frontend#restaurant-page]]
      - [Select a Restaurant to view its details](#1-select-a-restaurant-to-view-its-details)
      - [Check into a particular Restaurant](#2-check-into-a-particular-restaurant)
      - [Write a Review](#3-write-a-review)
