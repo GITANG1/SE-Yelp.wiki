@@ -1,6 +1,4 @@
-# Code Coverage
-
-## Front-end (Angular)
+# Front-end (Angular)
 
 With the Angular CLI we can run unit tests as well as create code coverage reports. Code coverage reports allow us to see any parts of our code base that may not be properly tested by our unit tests.
 
@@ -38,7 +36,7 @@ coverageIstanbulReporter: {
 ``` 
 
 
-## Back-end (Node.js)
+# Back-end (Node.js)
 
 _Note: This is likely to get changed as our understanding of node.js integration tests increases._
 
@@ -61,4 +59,4 @@ istanbul cover mocha test.spec
 
 
 ## Authors:
-  - Srishti Hunjan <shunjan@ufl.edu>
+  - Srishti Hunjan (<shunjan@ufl.edu>)
