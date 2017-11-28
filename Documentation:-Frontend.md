@@ -17,7 +17,7 @@
 - [Login Page](#login-page)
     - [Login](#1-login)
 
-- [Profile Page](#profile page)
+- [Profile Page](#profile-page)
     - [View User Profile](#1-view-user-profile)
     - [Update User Profile](#2-update-user-profile)
     - [Logout](#3-logout)
