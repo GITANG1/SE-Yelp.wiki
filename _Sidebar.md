@@ -1,4 +1,6 @@
 
+* [[Home]]
+
 * [[Documentation: Backend API]]
 
    - [[Restaurant API|Documentation: Backend API#restaurant-api]]
