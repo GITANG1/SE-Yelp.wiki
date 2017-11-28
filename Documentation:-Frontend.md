@@ -22,13 +22,32 @@ The Home page provides a quick search feature. Based on which tag the user click
 ## Restaurant Page
 1. **Selecting a Restaurant to view its details**
 
-When the user selects a particular Restaurant he is redirected to the Restaurant page where-in the user can view and interact with restaurant specific details, for instance: view the restaurant menu, check-in, write a review. If the user is not logged in, the check-in button is unavailable and the "Write a Review" button is disabled.
+When the user selects a particular Restaurant he is redirected to the Restaurant page where-in the user can view and interact with restaurant specific details, for instance: view the restaurant menu, check-in, write a review. If the user is not logged in, the check-in button is unavailable and the "Write a Review" button is disabled. The Restaurant Page Provides with three tabs viz. Overview , Menu and Reviews.
+
+* Overview Tab: Shows Restaurant specific Information that includes opening Hours, type of cuisine, website, Address, phone number, Average Cost info, 
+
+* Menu Tab : shows Restaurant Menu
+
+* Reviews Tab: Shows all reviews pertaining to that particular restaurant.
 
 ![restaurant page](https://github.com/GITANG1/SE-Yelp/blob/master/gifs/4.gif) 
 
 if the User is not logged-in the "Write a Review" button is disabled and asks the user to login
 
 ![write a review](https://github.com/GITANG1/SE-Yelp/blob/master/gifs/5.gif) 
+
+
+2. **Checking into a particular Restaurant**
+
+When the User Logs in the Check-in function becomes available to the user on the restaurant. The user can now check-in.
+
+![write a review](https://github.com/GITANG1/SE-Yelp/blob/master/gifs/8.gif) 
+
+3. **Write a Review**
+
+Since the User is now logged in the user can give review to the restaurant. The "Write a Review" button on the Restaurant Page allows the user access the page element that accepts user rating and review. When the user Submits the Review using "submit review" button the data is sent to the server and the reviews can now be seen in the reviews tab on the restaurant page
+
+![write a review](https://github.com/GITANG1/SE-Yelp/blob/master/gifs/9.gif) 
 
 
 ## Registration Page
@@ -43,3 +62,24 @@ Registration Fields required are:
 * Password(Password that user wants to set)
 
 ![Registration](https://github.com/GITANG1/SE-Yelp/blob/master/gifs/6.gif)
+
+## Login Page
+1. **Login**
+
+Users can login using their credentials i.e Username and Password that was set during registration. Users are Redirected to Home Page after Login. Login creates a session for a particular User. The Home Page now gives option to the users to View their own profile. Logout function is now available. 
+
+![Login](https://github.com/GITANG1/SE-Yelp/blob/master/gifs/7.gif)
+
+
+## Profile Page
+1. **View User Profile**
+
+Users can view their own profile on the profile page. The profile page has three tabs:
+
+* Check-ins: shows the restaurants the user has checked into.
+
+* Reviews : shows all restaurants the user has reviewed and the reviews.
+
+* Update : Allows to update user information.
+
+![Login](https://github.com/GITANG1/SE-Yelp/blob/master/gifs/10.gif)
