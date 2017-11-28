@@ -1,6 +1,35 @@
 # Backend API
 
- ## Restaurant API
+- [Restaurant API](#restaurant-api)
+    - [Restaurants Listing API](#1-restaurants-listing-api)
+    - [Restaurants Searching API](#2-restaurants-searching-api)
+    - [Restaurant Details API](#3-restaurant-details-api)
+    - [Restaurant Search by Geolocation API](#4-restaurant-search-by-geolocation-api)
+    - [Restaurant Search by Tags API](#5-restaurant-search-by-tags-api)
+
+- [Ratings API](#ratings-api)
+    - [Ratings Listing by Restaurant API](#1-ratings-listing-by-restaurant-api)
+    - [Ratings Listing by User API](#2-ratings-listing-by-user-api)
+    - [Ratings Insert API](#3-ratings-insert-api)
+    - [Ratings Delete API](#4-ratings-delete-api)
+
+- [Checkin API](#checkin-api)
+    - [Checkin Listing by User API](#1-checkin-listing-by-user-api)
+    - [Checkin by User for particular Restaurant API](#2-checkin-by-user-for-particular-restaurant-api)
+    - [Checkin Insert API](#3-checkin-insert-api)
+
+- [User API](#user-api)
+    - [User Register API](#1-user-register-api)
+    - [User authenticate API](#2-user-authenticate-api)
+    - [User Update API](#3-user-update-api)
+
+User API
+1. User Register API
+2. User Authenticate API
+3. User Update API
+
+
+
  ### 1. Restaurants Listing API
       GET restaurants/list
 
@@ -99,7 +128,7 @@
 
 
 
-### 2. Restaurant Searching API
+### 2. Restaurants Searching API
      POST restaurants/search/
 
 Search restaurants on the basis of a search string and city location.
@@ -761,7 +790,7 @@ Authenticate User and respond with JWT Token. Returns boolean true in success fi
 * **500**: Internal Server Error
 
 
-### 2. User Update API
+### 3. User Update API
      POST user/update/
 
 Update User information.
