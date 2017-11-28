@@ -27,3 +27,19 @@ When the user selects a particular Restaurant he is redirected to the Restaurant
 ![restaurant page](https://github.com/GITANG1/SE-Yelp/blob/master/gifs/4.gif) 
 
 if the User is not logged-in the "Write a Review" button is disabled and asks the user to login
+
+![write a review](https://github.com/GITANG1/SE-Yelp/blob/master/gifs/5.gif) 
+
+
+## Registration Page
+1. **Registering a new user**
+
+The Registration page allows a user to register so that the user can check-in and Write Reviews for restaurants.
+Registration Fields required are:
+
+* Name(Name of the User)
+* Username(Desired Username the user Wants)
+* Email(Email id of the user)
+* Password(Password that user wants to set)
+
+![Registration](https://github.com/GITANG1/SE-Yelp/blob/master/gifs/6.gif)
