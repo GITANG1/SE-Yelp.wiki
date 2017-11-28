@@ -52,3 +52,11 @@
      - [[View User Profile|Documentation:-Frontend#1-view-user-profile]]
      - [[Update User Profile|Documentation:-Frontend#2-update-user-profile]]
      - [[Logout|Documentation:-Frontend#3-logout]]
+
+* [[How to: Auto Code Documentation]]
+
+* [[How to: Code Coverage]]
+
+* [[How to: Elasticsearch Database]]
+
+* [[How to: End to End Testing Using Protractor]]
