@@ -83,3 +83,18 @@ Users can view their own profile on the profile page. The profile page has three
 * Update : Allows to update user information.
 
 ![Login](https://github.com/GITANG1/SE-Yelp/blob/master/gifs/10.gif)
+
+
+2. **Updating User Profile**
+
+The update tab allows the user to update User information. The "Update" button sends the updated information to the server.
+
+![Login](https://github.com/GITANG1/SE-Yelp/blob/master/gifs/11.gif)
+
+
+
+3. **Logout**
+
+Logout button is available for the user to logout
+
+![Login](https://github.com/GITANG1/SE-Yelp/blob/master/gifs/12.gif)
