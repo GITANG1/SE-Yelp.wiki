@@ -11,13 +11,13 @@
      - [[Check into a particular Restaurant|Documentation:-Frontend#2-check-into-a-particular-restaurant]]
      - [[Write a Review|Documentation:-Frontend#3-write-a-review]]
 
-  - [Registration Page](#registration-page)
-     - [Registering a new user](#1-register-a-new-user)
+  - [[Registration Page|Documentation:-Frontend#registration-page]]
+     - [[Registering a new user|Documentation:-Frontend#1-register-a-new-user]]
 
-  - [Login Page](#login-page)
-     - [Login](#1-login)
+  - [[Login Page|Documentation:-Frontend#login-page]]
+     - [[Login|Documentation:-Frontend#1-login]]
 
- - [Profile Page](#profile-page)
-     - [View User Profile](#1-view-user-profile)
-     - [Update User Profile](#2-update-user-profile)
-     - [Logout](#3-logout)
+ - [[Profile Page|Documentation:-Frontend#profile-page]]
+     - [[View User Profile|Documentation:-Frontend#1-view-user-profile]]
+     - [[Update User Profile|Documentation:-Frontend#2-update-user-profile]]
+     - [[Logout|Documentation:-Frontend#3-logout]]
