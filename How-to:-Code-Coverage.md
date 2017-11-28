@@ -38,8 +38,6 @@ coverageIstanbulReporter: {
 
 # Back-end (Node.js)
 
-_Note: This is likely to get changed as our understanding of node.js integration tests increases._
-
 Install istanbul globally: 
 ```
 npm i -g istanbul
@@ -50,9 +48,9 @@ Install mocha globally:
 npm i -g mocha
 ```
 
-In the test folder, run:
+Navigate to the folder containing the test file and run:
 ```
-istanbul cover mocha test.spec
+istanbul cover mocha test.js
 ```
 
 
