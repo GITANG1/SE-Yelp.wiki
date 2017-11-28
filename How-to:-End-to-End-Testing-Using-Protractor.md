@@ -19,5 +19,9 @@ webdriver-manager start
 
 4. To run a test: 
 ```
-protractor conf.js
+node e2e
 ```
+
+
+## Authors:
+  - Srishti Hunjan (<shunjan@ufl.edu>)
